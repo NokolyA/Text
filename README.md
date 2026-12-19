@@ -1,6 +1,5 @@
-https://shrimp.fish/sub/ERe8Jmh9STaAna9B
+https://drive.google.com/drive/folders/1DCUAaJmnHZMWCcclSvRNR6uDi2JQUeuo
 
-Печатные и нормативные источники
 
 1. ГОСТ Р 2.105-2019. Единая система конструкторской документации. Общие требования к текстовым документам.
 
